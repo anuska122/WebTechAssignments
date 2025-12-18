@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  #header {
+    height: 10vh;
+    background-color: rgb(106, 144, 169);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+  
+  #logo {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+  }
+
+  #navbar ul {
+    list-style: none;
+  }
+  
+  #navbar ul li {
+    display: inline-block;
+  }
+  
+  #navbar a {
+    text-decoration: none;
+    padding: 10px 15px;
+    color: black;
+    border-radius: 5px;
+  }
+  
+  #navbar a:hover {
+    background-color: rgb(122, 107, 107);
+    color: white;
+  }
+ 
+  #reg {
+    text-decoration: none;
+    padding: 10px 15px;
+    background-color: rgb(103, 120, 156);
+    border-radius: 5px;
+    color: black;
+  }
+  
+  #reg:hover {
+    background-color: rgb(122, 107, 107);
+    color: white;
+  }
+
+  #content {
+    height: 85vh;
+    display: flex;
+  }
+
+  #left-sidebar {
+    width: 20%;
+    background-color: rgb(171, 167, 146);
+    padding: 20px;
+  }
+  
+  #left-sidebar ul {
+    list-style: none;
+  }
+  
+  #left-sidebar ul li {
+    margin: 10px 0;
+  }
+  
+  #left-sidebar ul li a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    padding: 5px;
+  }
+  
+  #left-sidebar ul li a:hover {
+    background-color: rgb(238, 229, 186);
+    border-radius: 5px;
+  }
+
+  #main-content {
+    width: 60%;
+    background-color: rgb(218, 204, 240);
+    padding: 20px;
+  }
+
+  #right-sidebar {
+    width: 20%;
+    background-color: rgb(159, 201, 161);
+    padding: 20px;
+  }
+  
+  #searchbar {
+    display: flex;
+    gap: 5px;
+  }
+  
+  #searchbar input {
+    flex: 1;
+    padding: 5px;
+  }
+  
+  #searchbar button {
+    padding: 5px 10px;
+    background-color: rgb(78, 93, 141);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  #footer {
+    height: 5vh;
+    background-color: rgb(126, 147, 206);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
